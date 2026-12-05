@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>HiKana hero concept</title>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Bricolage+Grotesque:wght@400;600;700&family=Noto+Sans+JP:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1A1224;--paper:#FFF6EF;--pink:#FF4D8D;--teal:#0B6E6B;--tb:#14C4BE;--yellow:#FFE14A;--orange:#FF7A32;--stage:#140E1A}
+*{box-sizing:border-box}html,body{margin:0}
+body{font-family:"Bricolage Grotesque",sans-serif;background:var(--stage);color:#fff;overflow-x:hidden}
+.bar{height:10px;background:linear-gradient(90deg,var(--pink) 0 20%,var(--yellow) 20% 40%,var(--tb) 40% 60%,var(--orange) 60% 80%,#9be15d 80%)}
+nav{max-width:1180px;margin:0 auto;padding:22px 24px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:"Lilita One";font-size:30px}.logo i{color:var(--pink);font-style:normal}
+nav a{color:#fff;text-decoration:none;font-weight:700;margin-left:20px;font-size:15px}
+nav .cta{background:var(--yellow);color:var(--ink);padding:9px 16px;border-radius:999px}
+.hero{max-width:1180px;margin:0 auto;padding:26px 24px 70px;display:grid;grid-template-columns:1.02fr 1fr;gap:40px;align-items:center}
+.chip{display:inline-flex;gap:8px;align-items:center;background:#2a2033;border:1px solid #3c3348;border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px}
+.chip b{color:var(--yellow)}
+h1{font-family:"Lilita One";font-size:76px;line-height:.98;margin:18px 0 16px;letter-spacing:.5px}
+h1 span{color:var(--yellow)}h1 em{font-style:normal;color:var(--tb)}
+p.sub{font-size:19px;line-height:1.55;color:#eadfe9;max-width:520px;margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.store{display:flex;align-items:center;gap:10px;background:#fff;color:var(--ink);border-radius:14px;padding:11px 18px;font-weight:700;text-decoration:none;font-size:16px}
+.store small{display:block;font-weight:600;font-size:11px;opacity:.7}
+.store.dark{background:transparent;color:#fff;border:2px solid #fff}
+.proof{margin-top:22px;display:flex;gap:18px;align-items:center;color:#cfc4d4;font-size:14px}
+.stars{color:var(--yellow);letter-spacing:2px;font-size:16px}
+.stage{position:relative;height:600px}
+.kana{position:absolute;right:-30px;bottom:-10px;height:560px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45));opacity:.95}
+.phone{position:absolute;left:0;top:30px;width:300px;height:560px;background:#fff;border-radius:42px;border:10px solid #0d0a12;box-shadow:0 30px 70px rgba(0,0,0,.55);overflow:hidden;color:var(--ink)}
+.ph-top{background:var(--pink);color:#fff;padding:16px 16px 12px;display:flex;align-items:center;gap:10px}
+.av{width:38px;height:38px;border-radius:50%;background:#fff url(https://hikana.chat/assets/kana-illust-transparent.webp) 50% 18%/260% no-repeat;border:2px solid #fff}
+.ph-top b{font-family:"Lilita One";font-size:20px;display:block;line-height:1}.ph-top small{font-size:12px;opacity:.9}
+.live{margin-left:auto;font-size:11px;font-weight:700;background:rgba(255,255,255,.22);padding:3px 8px;border-radius:999px}
+.chat{padding:14px 12px 90px;display:flex;flex-direction:column;gap:10px;font-family:"Noto Sans JP","Bricolage Grotesque",sans-serif}
+.msg{max-width:86%;padding:10px 12px;border-radius:16px;font-size:15px;line-height:1.4;opacity:0;transform:translateY(8px);animation:in .5s forwards}
+.msg small{display:block;font-family:"Bricolage Grotesque";font-size:11.5px;color:#6a5f73;margin-top:3px}
+.k{background:#f3eef7;border-bottom-left-radius:4px}
+.u{background:var(--tb);color:#05302f;align-self:flex-end;border-bottom-right-radius:4px}
+.u small{color:#064b48}
+.wave{display:flex;gap:3px;align-items:center;height:18px;margin-bottom:4px}.wave i{width:3px;background:#05302f;border-radius:2px;animation:w 1s infinite ease-in-out}
+.wave i:nth-child(2){animation-delay:.1s}.wave i:nth-child(3){animation-delay:.2s}.wave i:nth-child(4){animation-delay:.3s}.wave i:nth-child(5){animation-delay:.15s}.wave i:nth-child(6){animation-delay:.25s}
+@keyframes w{0%,100%{height:4px}50%{height:16px}}
+.fix{background:#fff8d6;border:2px solid var(--yellow);border-radius:14px;padding:10px 12px;font-size:13.5px;opacity:0;animation:in .5s forwards}
+.fix b{color:var(--orange);font-family:"Bricolage Grotesque";font-size:12px;letter-spacing:.04em;text-transform:uppercase;display:block;margin-bottom:2px}
+.fix s{color:#a1949f}
+.m1{animation-delay:.4s}.m2{animation-delay:1.6s}.m3{animation-delay:2.8s}.m4{animation-delay:3.8s}
+@keyframes in{to{opacity:1;transform:none}}
+.mic{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);width:62px;height:62px;border-radius:50%;background:var(--pink);display:grid;place-items:center;box-shadow:0 0 0 0 rgba(255,77,141,.6);animation:p 1.8s infinite}
+.mic:after{content:"";width:16px;height:24px;border-radius:9px;background:#fff}
+@keyframes p{70%{box-shadow:0 0 0 18px rgba(255,77,141,0)}100%{box-shadow:0 0 0 0 rgba(255,77,141,0)}}
+.tag{position:absolute;right:20px;top:20px;background:var(--yellow);color:var(--ink);font-weight:800;padding:8px 14px;border-radius:12px;transform:rotate(4deg);font-size:15px;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}h1{font-size:54px}.stage{height:600px}.kana{height:420px;right:-40px}}
+</style></head><body>
+<div class="bar"></div>
+<nav><div class="logo">HiKana<i>.</i></div><div><a href="#">The experience</a><a href="#">Learn</a><a href="#">FAQ</a><a class="cta" href="#">Get the app</a></div></nav>
+<section class="hero">
+<div>
+<span class="chip"><b>★ 4.5</b> on the App Store · Free on iOS &amp; Android</span>
+<h1>Say it out loud.<br><span>Kana</span> <em>answers.</em></h1>
+<p class="sub">Talk to Kana in Japanese. She replies in her own voice and fixes what you said, right in the moment. Start with a simple hello.</p>
+<div class="btns">
+<a class="store" href="https://apps.apple.com/us/app/hikana-speak-learn-japanese/id6762956565"><span><small>Download on the</small>App Store</span></a>
+<a class="store dark" href="https://play.google.com/store/apps/details?id=com.learningjapanese.learnjp"><span><small>Get it on</small>Google Play</span></a>
+</div>
+<div class="proof"><span class="stars">★★★★★</span><span>"It feels like I finally have a language partner available whenever I need one."</span></div>
+</div>
+<div class="stage">
+<img class="kana" src="https://hikana.chat/assets/kana-illust-transparent.webp" alt="Kana">
+<div class="phone">
+<div class="ph-top"><div class="av"></div><div><b>Kana</b><small>Self-introductions</small></div><span class="live">● LIVE</span></div>
+<div class="chat">
+<div class="msg k m1">はじめまして！お名前は？<small>Nice to meet you! What's your name?</small></div>
+<div class="msg u m2"><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i></div>わたしは アレックス です。<small>you said, out loud</small></div>
+<div class="fix m3"><b>Kana's tip</b>Perfect grammar! Even more natural: <s>わたしは</s> アレックスです。 Drop わたしは when it's clear you mean yourself.</div>
+<div class="msg k m4">アレックスさん、よろしくね！どこから来たの？<small>Nice to meet you, Alex! Where are you from?</small></div>
+</div>
+<div class="mic"></div>
+</div>
+<div class="tag">Instant corrections ✓</div>
+</div>
+</section>
+</body></html>
